@@ -46,7 +46,8 @@ To connect computers in multiple networks using Distance Vector Routing Protocol
 *(Insert diagram or screenshot from Packet Tracer)*
 
 ---
-<img width="1082" height="423" alt="image" src="https://github.com/user-attachments/assets/c87b4e16-a5ab-4f20-acba-4140468d3b4d" />
+<img width="840" height="542" alt="image" src="https://github.com/user-attachments/assets/19cb571b-5d5e-40e4-a326-8f48f063632e" />
+
 
 ## 🧭 PROCEDURE
 
@@ -116,6 +117,8 @@ Router(config-router)# exit
 
 ## 🔍 Show RIP Routing Table
 ### Router# show ip route
+<img width="702" height="246" alt="image" src="https://github.com/user-attachments/assets/839dff6e-96f8-4860-9456-613f4077a4b0" />
+
 ### Expected output on Router0:
 ```
 R 192.168.3.0 [120/1] via 192.168.2.2, FastEthernet0/1
@@ -125,12 +128,13 @@ R 192.168.4.0 [120/1] via 192.168.2.2, FastEthernet0/1
 <img width="882" height="687" alt="image" src="https://github.com/user-attachments/assets/cdc69c5a-fd55-4456-8f96-b4d7cbbb0f11" />
 
 ### Expected output on Router1:
+
 ```
 R 192.168.1.0 [120/1] via 192.168.2.1, FastEthernet0/0
 R 192.168.2.0 [120/1] via 192.168.2.1, FastEthernet0/0
 ```
 ---
-<img width="864" height="839" alt="image" src="https://github.com/user-attachments/assets/d9170e29-0377-4661-83a4-7c3df139bfb4" />
+<img width="791" height="325" alt="image" src="https://github.com/user-attachments/assets/144e497a-0f73-4761-95e4-b077375bf08b" />
 
 ## 📶 Ping Test Between PCs
 Example: Ping from PC0 to PC3
@@ -138,8 +142,8 @@ C:\> ping 192.168.3.2
 ### Expected result: Successful replies from PC3.
 
 ### Repeat similar tests between other PCs (e.g., PC2 to PC5).
-
-## 📤 OUTPUT
+## OUTPUT : 
+<img width="557" height="392" alt="image" src="https://github.com/user-attachments/assets/21be5f6f-0cab-4ef4-9937-d08d4bcd7d31" />
 ---
 <img width="972" height="487" alt="image" src="https://github.com/user-attachments/assets/dbb66617-e002-49e9-aba7-4051c2831995" />
 
